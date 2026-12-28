@@ -25,3 +25,10 @@ Prioritize products using actual visits, sales, refunds and costs; do not treat 
 ## Try the workflow with sample data
 
 [Open Formelvia Software Lab](https://formelvia-labs.mer-kaya-adl-0714.chatgpt.site/?utm_source=github&utm_medium=organic_resource&utm_campaign=seller_analytics_guide) and choose Seller Analytics. Select USD, compare gross and net sales, then switch to EUR to view the separate sample record. Use fictional data only. The preview runs locally in your browser. It is not yet a fully validated commercial release or automated marketplace API integration. Meanwhile, explore [Formelvia's existing business software and digital products](https://formelvia-suite.netlify.app/shop/?utm_source=github&utm_medium=organic_resource&utm_campaign=seller_analytics_guide). No purchase is required to use this guide.
+
+
+### Monthly reconciliation and pricing
+
+The 1.0 release candidate includes monthly reports with a completeness indicator and a CSV export. Compare each month's totals against the original marketplace statements in the same currency. For pricing, enter your item cost, fixed fee, percentage fee and target contribution margin. For instance, a cost of 5, a fixed fee of 0.30, a 10% fee and a 40% target margin give a model price of 10.60. Actual fees and taxes vary, and the calculator uses your assumptions. This is a local software preview, not an automated marketplace connection.
+
+[Explore the other four Formelvia Software Lab previews](https://formelvia-labs.mer-kaya-adl-0714.chatgpt.site/?utm_source=github&utm_medium=organic_resource&utm_campaign=software_lab). No account or purchase is required for the fictional example workflows.
