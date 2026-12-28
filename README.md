@@ -28,6 +28,7 @@ The examples are static frontend starters. They do not include a backend, paymen
 
 If you also need to manage sales, orders, inventory, customer records (CRM), projects and operational reports, explore our separate browser-based business workspace.
 
+- [Business Suite Cloud product overview and features](https://formelvia-suite.netlify.app/business-suite/)
 - [Try the free, interactive Business Suite demo](https://formelvia-suite.netlify.app/professional/business-suite) with fictional sample data.
 - [View Business Suite Cloud access on Gumroad](https://formelvia.gumroad.com/l/formelvia-business-suite-cloud): $59.99 for one account and 365 days of access, with no automatic renewal.
 
