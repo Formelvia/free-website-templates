@@ -22,4 +22,6 @@ A fictional USD example: $100 gross, $5 refund, $10 platform fee, $3 advertising
 ## 5. Plan your next improvement
 Prioritize products using actual visits, sales, refunds and costs; do not treat checkout opens as purchases. Track advertising spending separately. Choose a reporting window and compare like-for-like currencies and channels.
 
-Formelvia is developing a separate Seller Analytics browser-local preview for this workflow. It is not yet a fully validated commercial release or automated marketplace API integration. Meanwhile, explore [Formelvia's existing business software and digital products](https://formelvia-suite.netlify.app/shop/?utm_source=github&utm_medium=organic_resource&utm_campaign=seller_analytics_guide). No purchase is required to use this guide.
+## Try the workflow with sample data
+
+[Open Formelvia Software Lab](https://formelvia-labs.mer-kaya-adl-0714.chatgpt.site/?utm_source=github&utm_medium=organic_resource&utm_campaign=seller_analytics_guide) and choose Seller Analytics. Select USD, compare gross and net sales, then switch to EUR to view the separate sample record. Use fictional data only. The preview runs locally in your browser. It is not yet a fully validated commercial release or automated marketplace API integration. Meanwhile, explore [Formelvia's existing business software and digital products](https://formelvia-suite.netlify.app/shop/?utm_source=github&utm_medium=organic_resource&utm_campaign=seller_analytics_guide). No purchase is required to use this guide.
