@@ -34,6 +34,10 @@ If you also need to manage sales, orders, inventory, customer records (CRM), pro
 
 Business Suite is an early-release hosted service, not part of these free frontend source files. It does not include banking integrations, statutory tax invoicing or payment processing.
 
+## Free business operations resource
+
+- [Inventory reorder checklist and sample CSV worksheet](business-operations/) — a practical stock review workflow, reorder-point formulas, and a downloadable fictional example. Independent of the hosted Business Suite; no purchase required.
+
 ## License
 
 These samples may be used and adapted for personal and client websites, including commercial websites. Do not redistribute or resell an unmodified sample as a standalone template. The paid products in the Formelvia shop are not included in this repository.
