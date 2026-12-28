@@ -20,8 +20,18 @@ The examples are static frontend starters. They do not include a backend, paymen
 
 ## Explore more from Formelvia
 
-- [Live demos of our premium website templates](https://formelvia.pages.dev/)
+- [Explore all 10 interactive website template previews](https://formelvia-suite.netlify.app/previews/) — frontend templates only.
+- [Formelvia product catalog and free guides](https://formelvia-suite.netlify.app/shop/)
 - [Formelvia digital template shop on Gumroad](https://formelvia.gumroad.com/)
+
+### Small business operations: Formelvia Business Suite Cloud
+
+If you also need to manage sales, orders, inventory, customer records (CRM), projects and operational reports, explore our separate browser-based business workspace.
+
+- [Try the free, interactive Business Suite demo](https://formelvia-suite.netlify.app/professional/business-suite) with fictional sample data.
+- [View Business Suite Cloud access on Gumroad](https://formelvia.gumroad.com/l/formelvia-business-suite-cloud): $59.99 for one account and 365 days of access, with no automatic renewal.
+
+Business Suite is an early-release hosted service, not part of these free frontend source files. It does not include banking integrations, statutory tax invoicing or payment processing.
 
 ## License
 
