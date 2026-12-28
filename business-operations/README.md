@@ -2,6 +2,22 @@
 
 A practical starting point for a shop, online seller or small wholesale team that wants to reduce stockouts without buying an inventory system first.
 
+## Free guides by business workflow
+
+| Workflow | Free resource |
+|---|---|
+| Inventory | [Reorder checklist and sample CSV](#1-start-with-a-reliable-item-list) |
+| Sales & orders • Returns • Stock movements | [Small business sales order and returns workflow](sales-orders-returns.md) |
+| Purchasing • Warehouses • Suppliers | [Purchase order and warehouse stock control checklist](purchasing-warehouse.md) |
+| Customers • CRM activity • Sales pipeline • Quotes | [Small business CRM pipeline and customer follow-up guide](crm-pipeline-quotes.md) |
+| Projects • Work queue • Calendar • Notifications | [Project delivery and weekly task planning checklist](project-delivery.md) |
+| Bookings • Staff & services • Calendar | [Appointment scheduling and service capacity checklist](bookings-staff-services.md) |
+| Receivables • Payables • Expenses • Cash ledger | [Small business receivables, payables and cash ledger guide](cash-receivables-payables.md) |
+| Reports • Analytics • Margin calculator • Overview | [Small business sales analytics and margin review checklist](operational-reporting.md) |
+| Audit • Data center • Team & access • Automation | [Small business workspace setup, permissions and data checklist](workspace-data-access.md) |
+
+All examples are fictional and independent of the paid cloud application. Use the one that matches your operations. No signup is required to read or download the resources.
+
 ## 1. Start with a reliable item list
 
 Assign one unique SKU to each sellable variant. Record units on hand, units reserved for customer orders, confirmed incoming units, average daily units sold, supplier lead time in days, and a safety stock buffer. Use the same unit (individual items, packs or cases) throughout each row. Count physical stock weekly, investigate discrepancies, and record returns separately.
