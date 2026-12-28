@@ -24,7 +24,7 @@ Prioritize products using actual visits, sales, refunds and costs; do not treat 
 
 ## Practice with sample data
 
-Use fictional records to practice the reconciliation process above. The five Formelvia Software Lab tools are moving to a dedicated branded address; their new access links will be added after live verification. Explore [Formelvia's existing business software and digital products](https://formelvia-suite.netlify.app/shop/?utm_source=github&utm_medium=organic_resource&utm_campaign=seller_analytics_guide) in the meantime.
+Use fictional records to practice the reconciliation process above. Try all five tools at [Formelvia Labs](https://formelvia-labs.netlify.app/?utm_source=github&utm_medium=organic_resource&utm_campaign=software_lab). Explore [Formelvia's existing business software and digital products](https://formelvia-suite.netlify.app/shop/?utm_source=github&utm_medium=organic_resource&utm_campaign=seller_analytics_guide) in the meantime.
 
 ### Monthly reconciliation and pricing
 
@@ -32,10 +32,14 @@ Compare each month's reported totals against original marketplace statements in 
 
 ### Five practical software workflows
 
-- Seller Analytics — marketplace CSV reporting: map Etsy, Gumroad and Shopify exports and reconcile order- versus line-level totals.
-- Freelancer Pro — time and project billing: distinguish labor from reimbursable expenses.
-- Document Studio — project documents: draft a fictional project brief and review placeholders.
-- Data Studio — CSV cleaning: inspect duplicates, choose columns and verify normalized records.
-- Booking Pro — resource scheduling: test overlapping appointments with fictional staff and times.
+- [Seller Analytics](https://formelvia-labs.netlify.app/seller.html) — marketplace CSV reporting: map Etsy, Gumroad and Shopify exports and reconcile order- versus line-level totals.
+- [Freelancer Pro](https://formelvia-labs.netlify.app/freelance.html) — time and project billing: distinguish labor from reimbursable expenses.
+- [Document Studio](https://formelvia-labs.netlify.app/document.html) — project documents: draft a fictional project brief and review placeholders.
+- [Data Studio](https://formelvia-labs.netlify.app/data.html) — CSV cleaning: inspect duplicates, choose columns and verify normalized records.
+- [Booking Pro](https://formelvia-labs.netlify.app/booking.html) — resource scheduling: test overlapping appointments with fictional staff and times.
 
 These are local-workspace tools with file-based interoperability, not automatic marketplace or calendar synchronization. Use fictional data in public demos.
+
+## Licensed access
+
+Compare the five public demos before choosing a product. Each Gumroad purchase includes the product-specific activation instructions and license key. [Browse Formelvia on Gumroad](https://formelvia.gumroad.com/).
