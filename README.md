@@ -34,9 +34,9 @@ If you also need to manage sales, orders, inventory, customer records (CRM), pro
 
 Business Suite is an early-release hosted service, not part of these free frontend source files. It does not include banking integrations, statutory tax invoicing or payment processing.
 
-## Free business operations resource
+## Free business operations resources
 
-- [Inventory reorder checklist and sample CSV worksheet](business-operations/) — a practical stock review workflow, reorder-point formulas, and a downloadable fictional example. Independent of the hosted Business Suite; no purchase required.
+- [Browse nine free small business operations guides](business-operations/) — inventory and reorder planning, sales and returns, warehouse purchasing, customer follow-ups, projects, appointments, cash records, margin reporting and workspace setup. Includes an independent sample stock CSV. No purchase required.
 
 ## License
 
