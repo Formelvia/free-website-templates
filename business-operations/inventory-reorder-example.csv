@@ -1,0 +1,4 @@
+sku,item,on_hand,reserved,inbound_confirmed,average_daily_units,lead_time_days,safety_stock,target_stock,reorder_point,inventory_position,status,suggested_order_units
+SKU-001,Desk organizer,28,6,12,4,6,10,68,34,34,Review reorder,34
+SKU-002,Packing tape,72,5,0,3,8,12,90,36,67,Monitor,0
+SKU-003,Shipping labels,10,2,0,2,5,6,32,16,8,Review reorder,24
