@@ -24,13 +24,15 @@ Prioritize products using actual visits, sales, refunds and costs; do not treat 
 
 ## Practice with sample data
 
-Use fictional records to practice the reconciliation process above. Try all five tools at [Formelvia Labs](https://formelvia-labs.netlify.app/?utm_source=github&utm_medium=organic_resource&utm_campaign=software_lab). Explore [Formelvia's existing business software and digital products](https://formelvia-suite.netlify.app/shop/?utm_source=github&utm_medium=organic_resource&utm_campaign=seller_analytics_guide) in the meantime.
+Use fictional records to practice the reconciliation process above. Try all five tools at [Formelvia Labs](https://formelvia-labs.netlify.app/?utm_source=github&utm_medium=organic_resource&utm_campaign=software_lab). Explore [Formelvia's existing business software and digital products](https://formelvia-suite.netlify.app/shop/?utm_source=github&utm_medium=organic_resource&utm_campaign=seller_analytics_guide).
 
 ### Monthly reconciliation and pricing
 
 Compare each month's reported totals against original marketplace statements in the same currency. For pricing, enter unit cost, fixed fee, percentage fee and desired contribution margin. With a cost of 5, a fixed fee of 0.30, a 10% fee and a 40% target margin, a model price is 10.60. Actual fees and taxes vary; the calculator uses your own assumptions.
 
 ### Five practical software workflows
+
+[Watch the five 18-second walkthroughs](https://formelvia-labs.netlify.app/media/?utm_source=github&utm_medium=organic_resource&utm_campaign=labs_launch) or try a sample task below.
 
 - [Seller Analytics](https://formelvia-labs.netlify.app/seller.html) — marketplace CSV reporting: map Etsy, Gumroad and Shopify exports and reconcile order- versus line-level totals.
 - [Freelancer Pro](https://formelvia-labs.netlify.app/freelance.html) — time and project billing: distinguish labor from reimbursable expenses.
@@ -42,4 +44,12 @@ These are local-workspace tools with file-based interoperability, not automatic 
 
 ## Licensed access
 
-Compare the five public demos before choosing a product. Each Gumroad purchase includes the product-specific activation instructions and license key. [Browse Formelvia on Gumroad](https://formelvia.gumroad.com/).
+Choose a license after testing the workflow with sample data. Each product opens in a browser and uses 30-minute activated sessions. Save your exports before leaving.
+
+- [Seller Analytics on Gumroad](https://formelvia.gumroad.com/l/btlfs?utm_source=github&utm_medium=organic_resource&utm_campaign=labs_launch)
+- [Freelancer Pro on Gumroad](https://formelvia.gumroad.com/l/lqhhuv?utm_source=github&utm_medium=organic_resource&utm_campaign=labs_launch)
+- [Document Studio on Gumroad](https://formelvia.gumroad.com/l/fwhely?utm_source=github&utm_medium=organic_resource&utm_campaign=labs_launch)
+- [Data Studio on Gumroad](https://formelvia.gumroad.com/l/zvrrcc?utm_source=github&utm_medium=organic_resource&utm_campaign=labs_launch)
+- [Booking Pro on Gumroad](https://formelvia.gumroad.com/l/aqvvoe?utm_source=github&utm_medium=organic_resource&utm_campaign=labs_launch)
+
+ Each Gumroad purchase includes the product-specific activation instructions and license key. [Browse Formelvia on Gumroad](https://formelvia.gumroad.com/).
