@@ -36,6 +36,8 @@ Business Suite is an early-release hosted service, not part of these free fronte
 
 ## Free CSV practice for online sellers
 
+[Open the interactive seller toolkit](https://formelvia-tools.plusmrx-5234.workers.dev/?utm_source=github&utm_medium=organic_resource&utm_campaign=video_practice) to try both examples in your browser without a download.
+
 [Work through two short spreadsheet exercises](seller-practice/) with fictional sales, answer keys and two offline interactive examples. See how two shops with $240 in sales end up $50 apart, then check which of three $35 records to keep. No account or upload needed.
 
 ## Try five small business workflows

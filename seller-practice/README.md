@@ -2,7 +2,11 @@
 
 Two free exercises for online sellers. All numbers are fictional. Use a spreadsheet or the offline examples below. No sign-up, customer records or file uploads are required.
 
-**To run an interactive example**, open the HTML file on GitHub, choose Download raw file and open it in a browser. Each example is self-contained. Only the optional links to videos, demos and licenses need internet access.
+**Try the exercises in your browser**
+
+[Compare fees and refunds](https://formelvia-tools.plusmrx-5234.workers.dev/seller-analytics?utm_source=github&utm_medium=organic_resource&utm_campaign=equal_sales) · [Check duplicate orders](https://formelvia-tools.plusmrx-5234.workers.dev/data-studio?utm_source=github&utm_medium=organic_resource&utm_campaign=duplicate_check)
+
+**To run an interactive example offline**, open the HTML file on GitHub, choose Download raw file and open it in a browser. Each example is self-contained. Only the optional links to videos, demos and licenses need internet access.
 
 ## 1. Where did the extra $50 go?
 
