@@ -34,6 +34,16 @@ If you also need to manage sales, orders, inventory, customer records (CRM), pro
 
 Business Suite is an early-release hosted service, not part of these free frontend source files. It does not include banking integrations, statutory tax invoicing or payment processing.
 
+## Try five small business workflows
+
+[Watch the 18-second product demos](https://formelvia-labs.netlify.app/media/?utm_source=github&utm_medium=organic_resource&utm_campaign=labs_workflows) or open a sample workspace below. These tools run separately from the website templates. Use fictional data for practice.
+
+- [Seller Analytics](https://formelvia-labs.netlify.app/seller.html?utm_source=github&utm_medium=organic_resource&utm_campaign=labs_workflows) — compare a sample month of orders with the [CSV reporting guide](seller-analytics/).
+- [Data Studio](https://formelvia-labs.netlify.app/data.html?utm_source=github&utm_medium=organic_resource&utm_campaign=labs_workflows) — check a sample CSV for duplicate rows before exporting it.
+- [Freelancer Pro](https://formelvia-labs.netlify.app/freelance.html?utm_source=github&utm_medium=organic_resource&utm_campaign=labs_workflows) — turn 90 minutes of client work into an itemized billing summary.
+- [Booking Pro](https://formelvia-labs.netlify.app/booking.html?utm_source=github&utm_medium=organic_resource&utm_campaign=labs_workflows) — test two overlapping appointments for the same room.
+- [Document Studio](https://formelvia-labs.netlify.app/document.html?utm_source=github&utm_medium=organic_resource&utm_campaign=labs_workflows) — prepare a project brief for a client handover.
+
 ## Free business operations resources
 
 - [Browse nine free small business operations guides](business-operations/) — inventory and reorder planning, sales and returns, warehouse purchasing, customer follow-ups, projects, appointments, cash records, margin reporting and workspace setup. Includes an independent sample stock CSV. No purchase required.
