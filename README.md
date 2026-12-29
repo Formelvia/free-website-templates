@@ -34,6 +34,10 @@ If you also need to manage sales, orders, inventory, customer records (CRM), pro
 
 Business Suite is an early-release hosted service, not part of these free frontend source files. It does not include banking integrations, statutory tax invoicing or payment processing.
 
+## Free CSV practice for online sellers
+
+[Work through two short spreadsheet exercises](seller-practice/) with fictional sales, answer keys and two offline interactive examples. See how two shops with $240 in sales end up $50 apart, then check which of three $35 records to keep. No account or upload needed.
+
 ## Try five small business workflows
 
 [Watch the 18-second product demos](https://formelvia-labs.netlify.app/media/?utm_source=github&utm_medium=organic_resource&utm_campaign=labs_workflows) or open a sample workspace below. These tools run separately from the website templates. Use fictional data for practice.

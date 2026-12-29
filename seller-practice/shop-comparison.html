@@ -1,0 +1,119 @@
+<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Formelvia | Shop cost comparison</title>
+<style>*{box-sizing:border-box}
+:root{--ink:#102434;--paper:#f5f7f5;--tone:#83eed0;--soft:#e4f7ed;--accent:#006e56;--line:#d6dedb;--dim:#4c6068;--panel:#112b3a}
+body.data{--tone:#ffd086;--soft:#fff2d9;--accent:#88400b;--panel:#172b40}
+body{margin:0;background:var(--paper);font:16px/1.55 system-ui,sans-serif;color:var(--ink)}
+a{color:inherit;text-underline-offset:4px}
+a:focus-visible,summary:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid #278ce6;outline-offset:4px}
+a:hover{color:var(--accent)}
+header,main,footer{width:min(1140px,92%);margin:auto}
+header,footer,.row,nav,.top,.results{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header,footer{padding:22px 0;font-size:.9rem}
+header{border-bottom:1px solid var(--line)}
+.brand{font-size:1.33rem;letter-spacing:-.055em;text-decoration:none;font-weight:800;display:flex;align-items:center;gap:9px}
+.mark{background:var(--ink);padding:6px;border-radius:9px}
+.mark svg{display:block;fill:var(--tone)}
+.hero{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:5%;padding:clamp(36px,5vw,74px) 0}
+.eyebrow,.top,.tag{font-weight:750;font-size:.74rem;text-transform:uppercase;letter-spacing:.095em}
+.eyebrow{color:var(--accent);display:flex;align-items:center;gap:9px}
+.eyebrow::before{content:"";width:20px;height:3px;background:currentColor}
+h1,h2,p{margin:0}
+h1{font-size:clamp(2.5rem,4.7vw,4.2rem);line-height:1.03;letter-spacing:-.056em;margin:18px 0 20px;max-width:16ch;text-wrap:balance}
+p{color:var(--dim);max-width:60ch}
+.intro{font-size:1.12rem}
+nav{margin:26px 0 12px;justify-content:flex-start;flex-wrap:wrap;gap:10px}
+.cta{color:white;background:var(--ink);font-size:.97rem;font-weight:700;border:1px solid var(--ink);padding:13px 18px;border-radius:10px;text-decoration:none;display:inline-flex;justify-content:center;align-items:center;gap:9px}
+.cta:hover{color:white;background:#21455d}
+.secondary{color:var(--ink);background:white;border-color:#b9c5c5}
+.secondary:hover{color:var(--ink);background:var(--soft)}
+.note{font-size:.85rem}
+.panel{background:var(--panel);color:white;padding:clamp(18px,3vw,36px);border-radius:22px;box-shadow:0 24px 46px -32px #0e233c80;min-width:0;font-variant-numeric:tabular-nums}
+.top{color:var(--tone);margin-bottom:20px}
+.tag{letter-spacing:.04em;background:#ffffff15;color:#f6f9fb;border-radius:6px;padding:5px 9px;font-size:.68rem}
+.panel h2{letter-spacing:-.03em;line-height:1.18;font-size:clamp(1.4rem,2.4vw,1.9rem);margin-bottom:8px}
+.panel p,.panel small{color:#c7d7e1;font-size:.9rem}
+.panel strong{color:var(--tone)}
+.bar{height:10px;background:#ffffff20;border-radius:2px;overflow:hidden;margin:6px 0 13px}
+.bar span{display:block;background:var(--tone);height:100%}
+.bar.muted span{background:#aac1d1}
+.bars{margin:18px 0 6px}
+.row{font-size:.96rem}
+.results{border-top:1px solid #ffffff30;margin:16px 0 0;padding-top:14px;flex-wrap:wrap}
+.results output{font-size:1.3rem;font-weight:700;line-height:1.2;letter-spacing:-.02em;color:var(--tone)}
+.panel button{background:var(--tone);border:0;font:inherit;font-size:.9rem;color:#102434;font-weight:700;padding:11px 14px;border-radius:8px;cursor:pointer}
+.panel button:hover{filter:brightness(1.1)}
+.controls{display:grid;grid-template-columns:1fr 1fr;gap:20px;margin-top:18px}
+label{font-size:.91rem}
+input{display:block;width:100%;margin:0;height:34px;accent-color:var(--tone);cursor:pointer}
+table{border-collapse:collapse;width:100%;margin:20px 0 14px;text-align:left}
+th,td{padding:9px 8px;border-bottom:1px solid #ffffff24;font-size:.9rem}
+th{color:#bbced9;font-size:.81rem}
+td:last-child,th:last-child{text-align:right}
+#repeat{background:#ffd0861c;color:var(--tone)}
+.panel .explain{font-size:.86rem;margin-top:12px}
+.info{border-top:1px solid var(--line);padding:36px 0;display:grid;grid-template-columns:1fr 1fr;gap:5%}
+.info h2{font-size:1.45rem;line-height:1.18;letter-spacing:-.03em;margin-bottom:15px}
+details{border-bottom:1px solid var(--line);padding:11px 0}
+summary{font-weight:650;cursor:pointer}
+details p{padding-top:9px;font-size:.95rem}
+.steps{padding-left:0;list-style:none;counter-reset:steps}
+.steps li{position:relative;margin-bottom:14px;padding-left:41px;color:var(--dim)}
+.steps li::before{counter-increment:steps;content:counter(steps);position:absolute;left:0;top:0;background:var(--soft);color:var(--accent);font-size:.83rem;font-weight:750;width:28px;line-height:28px;text-align:center;border-radius:50%}
+aside{background:var(--soft);border-radius:14px;padding:22px 26px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+aside p{font-size:.9rem;margin-top:4px}
+aside .cta{flex-shrink:0}
+footer{padding:26px 0 38px;flex-wrap:wrap}
+@media(max-width:850px){.hero,.info{grid-template-columns:1fr;gap:30px}.hero{padding:30px 0}.intro{font-size:1rem}aside{align-items:stretch;flex-direction:column}h1{max-width:19ch}header{padding:14px 0}.brand{font-size:1.15rem}th,td{padding:8px 4px}}
+@media(max-width:490px){nav{display:grid;margin:18px 0 10px}.panel{padding:19px 16px}.row{font-size:.87rem}.results{gap:12px}.top{letter-spacing:.045em}.results button{width:100%}.controls{gap:12px}label{font-size:.85rem}h1{font-size:2.25rem}footer{font-size:.81rem}table td,table th{font-size:.82rem}header{font-size:.8rem}}
+</style></head><body class="seller"><header><strong class="brand">Formelvia</strong>Free practice</header><main><section class="hero">
+<div><div class="eyebrow">Seller Analytics</div><h1>What’s left after fees, ads and refunds?</h1>
+<p class="intro">Compare two shops with $240 in sales each. Adjust ad spend and refunds to see how much each shop has left before other costs.</p>
+<nav><a class="cta" href="https://youtube.com/shorts/Y0K_Rt49nE0">Watch the example ↗</a><a class="cta secondary" href="https://formelvia-labs.netlify.app/seller.html?utm_source=github&amp;utm_medium=organic_resource&amp;utm_campaign=video_practice">Open free demo ↗</a></nav>
+<p class="note">This exercise runs offline. Both links require an internet connection.</p></div>
+<section class="panel" aria-labelledby="try"><div class="top">Try the example <span class="tag">Sample data</span></div><h2 id="try">Two shops, $240 each</h2>
+<p>Both shops pay $24 in fees. Shop A spends $50 on ads and refunds $16. Change Shop B below.</p>
+<div class="bars">
+<div class="row">Shop A <b>$150</b></div><div class="bar muted"><span style="width:62.5%"></span></div>
+<div class="row">Shop B <strong id="amount">$200</strong></div><div class="bar"><span id="meter" style="width:83.333%"></span></div>
+</div>
+<div class="controls">
+<label for="ads">Shop B ads <strong id="adLabel">$10</strong><input id="ads" type="range" min="0" max="120" value="10"></label>
+<label for="refunds">Refunds <strong id="refundLabel">$6</strong><input id="refunds" type="range" min="0" max="120" value="6"></label>
+</div>
+<div class="results"><output id="delta" aria-live="polite">B keeps $50 more</output><button id="reset" type="button">Reset example</button></div>
+<p class="explain">Subtract product costs, shipping and other expenses to estimate profit. The bars show positive balances only.</p></section>
+</section>
+</main><script>'use strict';
+const byId = id => document.getElementById(id);
+const dollars = n => (n<0?'-':'')+'$'+Math.abs(n);
+if (byId('ads')) {
+  const ads=byId('ads'), refunds=byId('refunds');
+  function compare(){
+    const left=240-24-Number(ads.value)-Number(refunds.value);
+    const gap=left-150;
+    byId('adLabel').textContent=dollars(+ads.value);
+    byId('refundLabel').textContent=dollars(+refunds.value);
+    byId('amount').textContent=dollars(left);
+    byId('meter').style.width=Math.max(0,left/240*100)+'%';
+    byId('delta').textContent=gap===0?'Both keep $150':'B keeps '+dollars(Math.abs(gap))+(gap>0?' more':' less');
+  }
+  for(const el of [ads,refunds]) el.addEventListener('input',compare);
+  byId('reset').addEventListener('click',()=>{
+    ads.value=ads.defaultValue;
+    refunds.value=refunds.defaultValue;
+    compare();
+  });
+  compare();
+}
+if(byId('toggle')){
+  const hint=byId('explain').textContent;
+  byId('toggle').addEventListener('click',()=>{
+    const removed=byId('repeat').hidden=!byId('repeat').hidden;
+    byId('total').textContent=removed?'2 rows · $70':'3 rows · $105';
+    byId('toggle').textContent=removed?'Restore example':'Remove duplicate';
+    byId('explain').textContent=removed?'One verified repeat removed. A101 and B202 each contribute $35.':hint;
+  });
+}
+
+</script></body></html>

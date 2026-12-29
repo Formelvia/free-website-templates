@@ -24,6 +24,8 @@ Prioritize products using actual visits, sales, refunds and costs; do not treat 
 
 ## Practice with sample data
 
+[Download the free CSV exercises and answer keys](../seller-practice/). Reconcile two shops and check an order export for duplicates, with examples you can run offline.
+
 Use fictional records to practice the reconciliation process above. Try all five tools at [Formelvia Labs](https://formelvia-labs.netlify.app/?utm_source=github&utm_medium=organic_resource&utm_campaign=software_lab). Explore [Formelvia's existing business software and digital products](https://formelvia-suite.netlify.app/shop/?utm_source=github&utm_medium=organic_resource&utm_campaign=seller_analytics_guide).
 
 ### Monthly reconciliation and pricing
