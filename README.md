@@ -18,6 +18,20 @@ Two free, responsive starter websites built with HTML, CSS and vanilla JavaScrip
 
 The examples are static frontend starters. They do not include a backend, payment system, or working booking integration.
 
+## Which portfolio layout fits your work?
+
+Try this quick test with three projects you would actually show a client. Give each project a title, a category and a one-sentence description of the result. Then decide what a visitor needs to do.
+
+| Visitor's goal | Layout to try | Check before choosing |
+| --- | --- | --- |
+| Read about your services and email you | [Studio North, free source](studio-intro/) | Replace the three service descriptions and the sample email. Check the contact link on your phone. |
+| Find work by category | [Creative Agency, paid source](https://formelvia.gumroad.com/l/formelvia-creative-agency-website?utm_source=github&utm_medium=organic_resource&utm_campaign=portfolio_fit&utm_content=agency) | Filter the projects by Brand identity and Digital. Open a project and check whether the detail view has room for your case study. |
+| Browse spaces and review design services | [Architecture & Interior Design, paid source](https://formelvia.gumroad.com/l/formelvia-architecture-interior-website?utm_source=github&utm_medium=organic_resource&utm_campaign=portfolio_fit&utm_content=architecture) | Try the gallery with a portrait photo and a landscape photo. Check the service sections and the inquiry layout. |
+
+**Mobile handoff check.** Ask a colleague to find one relevant project and the contact option without giving them directions. If they can do both on the free starter, keep it simple. For a larger portfolio, [compare the interactive previews](https://formelvia-suite.netlify.app/previews/?utm_source=github&utm_medium=organic_resource&utm_campaign=portfolio_fit&utm_content=compare) before buying.
+
+The two paid templates provide editable HTML, CSS and JavaScript. Plan your own hosting and form delivery. The demos show the interface only.
+
 ## Explore more from Formelvia
 
 - [Explore all 10 interactive website template previews](https://formelvia-suite.netlify.app/previews/) — frontend templates only.
