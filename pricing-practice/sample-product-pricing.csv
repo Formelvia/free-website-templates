@@ -1,0 +1,4 @@
+SKU,Item,Product_cost_USD,Packaging_USD,Seller_shipping_USD,Variable_fee_rate,Fixed_fee_USD,Sale_price_USD,Target_contribution_margin,Estimated_total_fee_USD,Estimated_contribution_USD,Estimated_contribution_margin,Minimum_target_price_USD
+H001,Sample ceramic mug,8,1.25,3,0.1,0.3,19,0.25,2.20,4.55,0.2395,19.31
+H002,Sample woven pouch,5.5,0.75,2.5,0.12,0.35,15,0.25,2.15,4.10,0.2733,14.45
+H003,Sample gift set,14,2,4.5,0.15,0.4,30,0.25,4.90,4.60,0.1533,34.84
