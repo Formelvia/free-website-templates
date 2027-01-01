@@ -1,0 +1,5 @@
+Type,Account,Balance_USD
+Asset,Cash,1200
+Asset,Equipment,800
+Liability,Loan,700
+Liability,Card,200

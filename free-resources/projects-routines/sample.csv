@@ -1,0 +1,5 @@
+Task_ID,Task,Priority,Estimated_minutes,Actual_minutes,Status
+T01,Review task list,High,30,25,Done
+T02,Draft project brief,High,60,65,Done
+T03,Review shopping list,Medium,45,40,Done
+T04,Prepare next week,Low,25,,Planned

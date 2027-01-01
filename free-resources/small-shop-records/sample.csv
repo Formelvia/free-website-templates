@@ -1,0 +1,5 @@
+Order_ID,Line_ID,Item,Status,Amount_USD,Paid_USD,Due_date
+A101,01,Sample mug,Fulfilled,60,60,2027-01-10
+A101,02,Sample coaster,Fulfilled,40,40,2027-01-10
+A102,01,Sample bag,Pending,50,0,2027-01-12
+A103,01,Sample pouch,Fulfilled,30,30,2027-01-13

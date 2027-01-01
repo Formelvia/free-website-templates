@@ -1,0 +1,4 @@
+Client_ID,Task,Minutes,Hourly_rate_USD,Billable
+C01,Design review,90,60,Yes
+C01,Revision,30,60,Yes
+Internal,Portfolio cleanup,45,60,No

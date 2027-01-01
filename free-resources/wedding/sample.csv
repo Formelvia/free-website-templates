@@ -1,0 +1,7 @@
+Guest_ID,Group,RSVP,Table_placeholder
+G001,A,Accepted,1
+G002,A,Accepted,1
+G003,B,Pending,
+G004,B,Declined,
+G005,C,Accepted,2
+G006,C,Accepted,2

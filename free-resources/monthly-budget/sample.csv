@@ -1,0 +1,7 @@
+Category,Type,Planned_USD,Actual_USD
+Rent,Expense,900,900
+Utilities,Expense,120,135
+Groceries,Expense,320,300
+Transport,Expense,150,155
+Subscriptions,Expense,35,35
+Savings transfer,Allocation,200,200

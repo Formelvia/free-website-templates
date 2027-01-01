@@ -36,6 +36,10 @@ The two paid templates provide editable HTML, CSS and JavaScript. Plan your own 
 
 [Evaluate an HTML dashboard template before buying](dashboard-template-evaluation.md) — five practical tests for navigation, table search, charts, CSV export and mobile usability, with fictional order records and guidance on what a frontend does not include.
 
+## Free practice resource library
+
+[Browse nine free practice guides and sample CSVs](free-resources/) — budgeting, saving, debt, shop records, job applications, wedding planning, routine planning, freelancing and website template acceptance tests. No sign-up or purchase is required.
+
 ## Explore more from Formelvia
 
 - [Explore all 10 interactive website template previews](https://formelvia-suite.netlify.app/previews/) — frontend templates only.
