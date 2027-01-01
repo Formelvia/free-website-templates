@@ -32,6 +32,10 @@ Try this quick test with three projects you would actually show a client. Give e
 
 The two paid templates provide editable HTML, CSS and JavaScript. Plan your own hosting and form delivery. The demos show the interface only.
 
+## Free admin dashboard acceptance checklist
+
+[Evaluate an HTML dashboard template before buying](dashboard-template-evaluation.md) — five practical tests for navigation, table search, charts, CSV export and mobile usability, with fictional order records and guidance on what a frontend does not include.
+
 ## Explore more from Formelvia
 
 - [Explore all 10 interactive website template previews](https://formelvia-suite.netlify.app/previews/) — frontend templates only.
