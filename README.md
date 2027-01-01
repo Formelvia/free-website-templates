@@ -58,6 +58,10 @@ Business Suite is an early-release hosted service, not part of these free fronte
 
 [Work through two short spreadsheet exercises](seller-practice/) with fictional sales, answer keys and two offline interactive examples. See how two shops with $240 in sales end up $50 apart, then check which of three $35 records to keep. No account or upload needed.
 
+## Free product pricing worksheet
+
+[Practice product pricing with three fictional items](pricing-practice/) — download a sample CSV and test product costs, seller-paid shipping, fixed and variable fees, contribution margin and target price. Includes formulas and an answer key; no purchase required.
+
 ## Try five small business workflows
 
 [Watch the 18-second product demos](https://formelvia-labs.netlify.app/media/?utm_source=github&utm_medium=organic_resource&utm_campaign=labs_workflows) or open a sample workspace below. These tools run separately from the website templates. Use fictional data for practice.
